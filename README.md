@@ -10,7 +10,8 @@ Procurement, Warehouse, Production Planning & Quality Management Platform (Suppl
 - [x] Assessment 02 — Backend APIs, Validation, AI Orchestrator & Unit Tests (`docs/assessment-02-backend-apis.md`)
 - [x] Assessment 03 — Core Domain Modules, Stock Reservations & Persistence Layer (`docs/assessment-03-domain-persistence.md`)
 - [x] Assessment 04 — Frontend Baseline, MRP Console & AI Replenishment UI (`docs/assessment-04-frontend-mrp.md`)
-- [ ] Assessments 05–15 — Workflows, Integrations, CI/CD, Incident Simulation & Deployment
+- [x] Assessment 05 — Procurement Workflows, PO State Machine & SLA Scoring (`docs/assessment-05-procurement-workflows.md`)
+- [ ] Assessments 06–15 — Analytics, Integrations, CI/CD, Incident Simulation & Deployment
 
 ## Quickstart
 Backend:
