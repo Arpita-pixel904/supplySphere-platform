@@ -14,7 +14,8 @@ Procurement, Warehouse, Production Planning & Quality Management Platform (Suppl
 - [x] Assessment 06 — Supply Chain Analytics, MRP Forecasting & KPIs (`docs/assessment-06-analytics-mrp.md`)
 - [x] Assessment 07 — Quality Gates, Incoming Inspection & Quarantine Workflows (`docs/assessment-07-quality-gates.md`)
 - [x] Assessment 08 — External Integrations, HMAC Webhooks & Audit Log (`docs/assessment-08-integrations.md`)
-- [ ] Assessments 09–15 — Security, Observability, CI/CD, Incident Simulation & Deployment
+- [x] Assessment 09 — Security Hardening, Rate Limiting & RBAC (`docs/assessment-09-security-rbac.md`)
+- [ ] Assessments 10–15 — Observability, CI/CD, Containerization, Incident Simulation & Deployment
 
 ## Quickstart
 Backend:
