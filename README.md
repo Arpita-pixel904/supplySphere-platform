@@ -18,11 +18,13 @@ Procurement, Warehouse, Production Planning & Quality Management Platform (Suppl
 - [x] Assessment 10 — Observability, Telemetry & Readiness Probes (`docs/assessment-10-observability.md`)
 - [x] Assessment 11 — CI/CD Automation & GitHub Actions Pipeline (`docs/assessment-11-cicd.md`)
 - [x] Assessment 12 — Containerization, Dockerfiles & Compose Stack (`docs/assessment-12-containerization.md`)
-- [ ] Assessments 13–15 — Load Testing, Incident Simulation & Production Deployment
+- [x] Assessment 13 — Load Testing & Performance Benchmarks (`docs/assessment-13-load-testing.md`)
+- [ ] Assessments 14–15 — Incident Simulation & Production Deployment
 
 ## Quickstart
 Backend:
 ```cmd
 cd backend
 npm test
+npm run loadtest
 npm start
