@@ -9,9 +9,11 @@ Procurement, Warehouse, Production Planning & Quality Management Platform (Suppl
 - [x] Assessment 01 — Project Scaffolding, Repo Setup & Manufacturing Frontend Baseline
 - [x] Assessment 02 — Backend APIs, Validation, AI Orchestrator & Unit Tests (`docs/assessment-02-backend-apis.md`)
 - [x] Assessment 03 — Core Domain Modules, Stock Reservations & Persistence Layer (`docs/assessment-03-domain-persistence.md`)
-- [ ] Assessments 04–15 — MRP Planning, Integrations, CI/CD, Incident Simulation & Deployment
+- [x] Assessment 04 — Frontend Baseline, MRP Console & AI Replenishment UI (`docs/assessment-04-frontend-mrp.md`)
+- [ ] Assessments 05–15 — Workflows, Integrations, CI/CD, Incident Simulation & Deployment
 
-## Backend Quickstart
+## Quickstart
+Backend:
 ```cmd
 cd backend
 npm test
