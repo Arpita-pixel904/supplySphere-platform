@@ -7,6 +7,7 @@ import reservationsRouter from './routes/reservations.js';
 import approvalsRouter from './routes/approvals.js';
 import analyticsRouter from './routes/analytics.js';
 import qualityRouter from './routes/quality.js';
+import integrationsRouter from './routes/integrations.js';
 import aiRouter from './routes/ai.js';
 
 const app = express();
@@ -15,7 +16,7 @@ app.use(cors());
 app.use(express.json());
 
 app.get('/health', (_req, res) => {
-  res.json({ status: 'ok', service: 'supplysphere-backend', assessment: 7 });
+  res.json({ status: 'ok', service: 'supplysphere-backend', assessment: 8 });
 });
 
 app.use('/api/v1/sellers', sellersRouter);
@@ -25,6 +26,7 @@ app.use('/api/v1/reservations', reservationsRouter);
 app.use('/api/v1/approvals', approvalsRouter);
 app.use('/api/v1/analytics', analyticsRouter);
 app.use('/api/v1/quality', qualityRouter);
+app.use('/api/v1/integrations', integrationsRouter);
 app.use('/api/v1/ai', aiRouter);
 
 app.use((_req, res) => {
