@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: supplysphere-backend
+    runtime: node
+    rootDir: backend
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: USE_POSTGRES
+        value: "false"
+      - key: WEBHOOK_DRY_RUN
+        value: "true"

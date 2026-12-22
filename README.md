@@ -20,7 +20,7 @@ Procurement, Warehouse, Production Planning & Quality Management Platform (Suppl
 - [x] Assessment 12 — Containerization, Dockerfiles & Compose Stack (`docs/assessment-12-containerization.md`)
 - [x] Assessment 13 — Load Testing & Performance Benchmarks (`docs/assessment-13-load-testing.md`)
 - [x] Assessment 14 — Incident Simulation & Runbook Verification (`docs/assessment-14-incident-simulation.md`)
-- [ ] Assessment 15 — Production Deployment (Render & Vercel)
+- [x] Assessment 15 — Production Deployment, Render Blueprint & Vercel Config (`docs/assessment-15-deployment.md`)
 
 ## Quickstart
 Backend:
