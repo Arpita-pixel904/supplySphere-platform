@@ -3,7 +3,7 @@
 Procurement, Warehouse, Production Planning & Quality Management Platform (Supply Chain & Manufacturing).
 
 - **Repository:** https://github.com/Arpita-pixel904/supplySphere-platform
-- **Stack:** Next.js (App Router), TypeScript, Tailwind CSS, Node.js (Express ES Modules), Python/FastAPI, PostgreSQL
+- **Stack:** Next.js (App Router), TypeScript, Tailwind CSS, Node.js (Express ES Modules), Python/FastAPI, PostgreSQL, Docker
 
 ## Assessment Progress
 - [x] Assessment 01 — Project Scaffolding, Repo Setup & Manufacturing Frontend Baseline
@@ -17,7 +17,8 @@ Procurement, Warehouse, Production Planning & Quality Management Platform (Suppl
 - [x] Assessment 09 — Security Hardening, Rate Limiting & RBAC (`docs/assessment-09-security-rbac.md`)
 - [x] Assessment 10 — Observability, Telemetry & Readiness Probes (`docs/assessment-10-observability.md`)
 - [x] Assessment 11 — CI/CD Automation & GitHub Actions Pipeline (`docs/assessment-11-cicd.md`)
-- [ ] Assessments 12–15 — Containerization, Load Testing, Incident Simulation & Deployment
+- [x] Assessment 12 — Containerization, Dockerfiles & Compose Stack (`docs/assessment-12-containerization.md`)
+- [ ] Assessments 13–15 — Load Testing, Incident Simulation & Production Deployment
 
 ## Quickstart
 Backend:
