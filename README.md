@@ -1,3 +1,4 @@
+```markdown
 # SupplySphere Platform
 
 Procurement, Warehouse, Production Planning & Quality Management Platform (Supply Chain & Manufacturing).
@@ -15,7 +16,8 @@ Procurement, Warehouse, Production Planning & Quality Management Platform (Suppl
 - [x] Assessment 07 — Quality Gates, Incoming Inspection & Quarantine Workflows (`docs/assessment-07-quality-gates.md`)
 - [x] Assessment 08 — External Integrations, HMAC Webhooks & Audit Log (`docs/assessment-08-integrations.md`)
 - [x] Assessment 09 — Security Hardening, Rate Limiting & RBAC (`docs/assessment-09-security-rbac.md`)
-- [ ] Assessments 10–15 — Observability, CI/CD, Containerization, Incident Simulation & Deployment
+- [x] Assessment 10 — Observability, Telemetry & Readiness Probes (`docs/assessment-10-observability.md`)
+- [ ] Assessments 11–15 — CI/CD, Containerization, Load Testing, Incident Simulation & Deployment
 
 ## Quickstart
 Backend:
