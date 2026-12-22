@@ -1,3 +1,4 @@
+```markdown
 # SupplySphere Platform
 
 Procurement, Warehouse, Production Planning & Quality Management Platform (Supply Chain & Manufacturing).
@@ -11,7 +12,8 @@ Procurement, Warehouse, Production Planning & Quality Management Platform (Suppl
 - [x] Assessment 03 — Core Domain Modules, Stock Reservations & Persistence Layer (`docs/assessment-03-domain-persistence.md`)
 - [x] Assessment 04 — Frontend Baseline, MRP Console & AI Replenishment UI (`docs/assessment-04-frontend-mrp.md`)
 - [x] Assessment 05 — Procurement Workflows, PO State Machine & SLA Scoring (`docs/assessment-05-procurement-workflows.md`)
-- [ ] Assessments 06–15 — Analytics, Integrations, CI/CD, Incident Simulation & Deployment
+- [x] Assessment 06 — Supply Chain Analytics, MRP Forecasting & KPIs (`docs/assessment-06-analytics-mrp.md`)
+- [ ] Assessments 07–15 — Quality Gates, Integrations, CI/CD, Incident Simulation & Deployment
 
 ## Quickstart
 Backend:
