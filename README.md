@@ -19,7 +19,8 @@ Procurement, Warehouse, Production Planning & Quality Management Platform (Suppl
 - [x] Assessment 11 — CI/CD Automation & GitHub Actions Pipeline (`docs/assessment-11-cicd.md`)
 - [x] Assessment 12 — Containerization, Dockerfiles & Compose Stack (`docs/assessment-12-containerization.md`)
 - [x] Assessment 13 — Load Testing & Performance Benchmarks (`docs/assessment-13-load-testing.md`)
-- [ ] Assessments 14–15 — Incident Simulation & Production Deployment
+- [x] Assessment 14 — Incident Simulation & Runbook Verification (`docs/assessment-14-incident-simulation.md`)
+- [ ] Assessment 15 — Production Deployment (Render & Vercel)
 
 ## Quickstart
 Backend:
