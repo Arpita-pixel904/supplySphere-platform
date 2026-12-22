@@ -4,7 +4,7 @@ import http from 'node:http';
 import app from '../app.js';
 import { memoryStore } from '../store/memoryStore.js';
 
-function requestJson(server, method, path, payload) {
+function requestJson(server, method, path, payload, headers = {}) {
   return new Promise((resolve, reject) => {
     const body = payload ? JSON.stringify(payload) : null;
     const address = server.address();
@@ -16,7 +16,8 @@ function requestJson(server, method, path, payload) {
         method,
         headers: {
           'Content-Type': 'application/json',
-          ...(body ? { 'Content-Length': Buffer.byteLength(body) } : {})
+          ...(body ? { 'Content-Length': Buffer.byteLength(body) } : {}),
+          ...headers
         }
       },
       (res) => {
@@ -40,7 +41,13 @@ test('SupplySphere Assessment 05 PO state machine and SLA scores', async () => {
   const server = app.listen(0);
 
   try {
-    const scores = await requestJson(server, 'GET', '/api/v1/approvals/supplier-scores');
+    const scores = await requestJson(
+      server,
+      'GET',
+      '/api/v1/approvals/supplier-scores',
+      null,
+      { 'x-role': 'manager' }
+    );
     assert.equal(scores.status, 200);
     assert.equal(scores.json.count, 2);
 
@@ -50,14 +57,22 @@ test('SupplySphere Assessment 05 PO state machine and SLA scores', async () => {
     });
     const poId = created.json.data.id;
 
-    const invalid = await requestJson(server, 'POST', `/api/v1/approvals/orders/${poId}/transition`, {
-      nextStatus: 'RECEIVED'
-    });
+    const invalid = await requestJson(
+      server,
+      'POST',
+      `/api/v1/approvals/orders/${poId}/transition`,
+      { nextStatus: 'RECEIVED' },
+      { 'x-role': 'manager' }
+    );
     assert.equal(invalid.status, 409);
 
-    const approved = await requestJson(server, 'POST', `/api/v1/approvals/orders/${poId}/transition`, {
-      nextStatus: 'APPROVED'
-    });
+    const approved = await requestJson(
+      server,
+      'POST',
+      `/api/v1/approvals/orders/${poId}/transition`,
+      { nextStatus: 'APPROVED' },
+      { 'x-role': 'manager' }
+    );
     assert.equal(approved.status, 200);
     assert.equal(approved.json.data.status, 'APPROVED');
   } finally {
